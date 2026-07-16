@@ -439,3 +439,46 @@ COM5
 
 !ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-17 00:26:13.431
 !MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-17 02:03:27.541
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM4
+COM3
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-17 02:03:27.543
+!MESSAGE port: COM4
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-17 02:03:27.545
+!MESSAGE port: COM3
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-17 02:09:33.134
+!MESSAGE Indexed 'Push_Button_Interrupt_LED' (20 sources, 116 headers) in 1,26 sec: 10.746 declarations; 41.890 references; 1 unresolved inclusions; 92 syntax errors; 238 unresolved names (%0,45)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-17 02:14:42.291
+!MESSAGE Indexed 'Push_Button_Interrupt_LED' (20 sources, 116 headers) in 1,61 sec: 10.750 declarations; 41.895 references; 1 unresolved inclusions; 92 syntax errors; 240 unresolved names (%0,45)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-17 02:17:57.812
+!MESSAGE Indexed 'Push_Button_Interrupt_LED' (20 sources, 116 headers) in 0,886 sec: 10.746 declarations; 41.891 references; 1 unresolved inclusions; 92 syntax errors; 240 unresolved names (%0,45)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-17 02:21:07.888
+!MESSAGE Indexed 'Push_Button_Interrupt_LED' (20 sources, 116 headers) in 0,872 sec: 10.746 declarations; 41.891 references; 1 unresolved inclusions; 92 syntax errors; 240 unresolved names (%0,45)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-17 02:22:58.263
+!MESSAGE Indexed 'Push_Button_Interrupt_LED' (20 sources, 116 headers) in 0,908 sec: 10.746 declarations; 41.903 references; 1 unresolved inclusions; 92 syntax errors; 238 unresolved names (%0,45)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-17 02:23:59.929
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM4
+COM3
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-17 02:23:59.930
+!MESSAGE port: COM4
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-17 02:23:59.930
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-17 02:23:59.930
+!MESSAGE port: COM5
