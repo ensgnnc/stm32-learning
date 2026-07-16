@@ -1,14 +1,20 @@
-14:50:11 **** Incremental Build of configuration Debug for project Nucleo_Blink ****
+17:11:50 **** Incremental Build of configuration Debug for project Push_Button_LED ****
 make -j20 all 
-arm-none-eabi-size  Nucleo_Blink.elf 
+arm-none-eabi-gcc -o "Push_Button_LED.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\enisg\OneDrive\Masaüstü\Electronics\Push_Button_LED\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Push_Button_LED.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Push_Button_LED.elf
+ 
+arm-none-eabi-size  Push_Button_LED.elf 
+arm-none-eabi-objdump -h -S Push_Button_LED.elf  > "Push_Button_LED.list"
    text	   data	    bss	    dec	    hex	filename
-   7128	     16	   1568	   8712	   2208	Nucleo_Blink.elf
+   7212	     16	   1568	   8796	   225c	Push_Button_LED.elf
 Finished building: default.size.stdout
  
-14:50:21 **** Incremental Build of configuration Debug for project Nucleo_Blink ****
+Finished building: Push_Button_LED.list
+ 
+17:11:53 **** Incremental Build of configuration Debug for project Push_Button_LED ****
 make -j20 all 
-arm-none-eabi-size  Nucleo_Blink.elf 
+arm-none-eabi-size  Push_Button_LED.elf 
    text	   data	    bss	    dec	    hex	filename
-   7128	     16	   1568	   8712	   2208	Nucleo_Blink.elf
+   7212	     16	   1568	   8796	   225c	Push_Button_LED.elf
 Finished building: default.size.stdout
  

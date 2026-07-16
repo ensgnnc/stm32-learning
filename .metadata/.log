@@ -240,3 +240,152 @@ COM5
 
 !ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 15:23:03.392
 !MESSAGE port: 
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-16 16:02:29.252
+!MESSAGE Indexed 'Push_Button_LED' (24 sources, 145 headers) in 2,17 sec: 12.382 declarations; 44.940 references; 5 unresolved inclusions; 125 syntax errors; 1.154 unresolved names (%2)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:05:39.404
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:05:39.404
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:06:29.349
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:06:29.349
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:09:58.340
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:09:58.341
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:12:18.348
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:12:18.348
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:12:40.339
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:12:40.340
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:12:54.341
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:12:54.343
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:21:03.371
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:21:03.373
+!MESSAGE port: COM5
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-16 16:29:26.356
+!MESSAGE Indexed 'Push_Button_LED' (20 sources, 116 headers) in 1,82 sec: 10.740 declarations; 41.855 references; 1 unresolved inclusions; 92 syntax errors; 238 unresolved names (%0,45)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:31:47.422
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:31:47.424
+!MESSAGE port: 
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-16 16:33:19.095
+!MESSAGE Indexed 'Push_Button_LED' (20 sources, 116 headers) in 1,69 sec: 10.740 declarations; 41.855 references; 1 unresolved inclusions; 92 syntax errors; 238 unresolved names (%0,45)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:40:04.361
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:40:04.361
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:43:37.395
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:43:37.397
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:46:58.345
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:46:58.346
+!MESSAGE port: COM5
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-16 16:48:05.626
+!MESSAGE Indexed 'Push_Button_LED' (20 sources, 116 headers) in 1,61 sec: 10.740 declarations; 41.855 references; 1 unresolved inclusions; 92 syntax errors; 238 unresolved names (%0,45)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:48:30.368
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 16:48:30.369
+!MESSAGE port: 
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-16 16:55:35.467
+!MESSAGE Indexed 'Push_Button_LED' (20 sources, 116 headers) in 0,846 sec: 10.741 declarations; 41.881 references; 1 unresolved inclusions; 92 syntax errors; 238 unresolved names (%0,45)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-16 17:03:32.922
+!MESSAGE Indexed 'Push_Button_LED' (20 sources, 116 headers) in 5,22 sec: 10.741 declarations; 41.881 references; 1 unresolved inclusions; 92 syntax errors; 238 unresolved names (%0,45)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:04:55.340
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:04:55.340
+!MESSAGE port: COM5
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-16 17:11:49.718
+!MESSAGE Indexed 'Push_Button_LED' (20 sources, 116 headers) in 0,942 sec: 10.741 declarations; 41.881 references; 1 unresolved inclusions; 92 syntax errors; 238 unresolved names (%0,45)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:21:48.386
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:21:48.387
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:22:32.363
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:22:32.364
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:22:54.333
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:22:54.334
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:31:25.960
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-07-16 17:31:25.961
+!MESSAGE port: COM5
