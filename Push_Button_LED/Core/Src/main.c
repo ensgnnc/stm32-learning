@@ -89,6 +89,12 @@ int main(void)
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
 
+  GPIO_PinState last_raw_state = GPIO_PIN_SET;
+  GPIO_PinState stable_state = GPIO_PIN_SET;
+
+  uint32_t last_change_time = 0;
+  const uint32_t debounce_timer = 20;
+
   /* USER CODE END 2 */
 
   /* Initialize USER push-button, will be used to trigger an interrupt each time it's pressed.*/
@@ -99,12 +105,23 @@ int main(void)
   while (1)
   {
 
-	if(HAL_GPIO_ReadPin(LED_BUTTON_GPIO_Port, LED_BUTTON_Pin) == GPIO_PIN_RESET){
-		HAL_GPIO_WritePin(LD1_GPIO_Port, LD1_Pin, GPIO_PIN_SET);
+	GPIO_PinState raw_state = HAL_GPIO_ReadPin(LED_BUTTON_GPIO_Port, LED_BUTTON_Pin);
+
+	if(raw_state != last_raw_state) {
+		last_change_time = HAL_GetTick();
+		last_raw_state = raw_state;
 	}
-	else{
-		HAL_GPIO_WritePin(LD1_GPIO_Port, LD1_Pin, GPIO_PIN_RESET);
+
+	if ((HAL_GetTick() - last_change_time) >= debounce_timer) {
+		if(raw_state != stable_state){
+			stable_state = raw_state;
+
+			if(stable_state	== GPIO_PIN_RESET) {
+				HAL_GPIO_TogglePin(LD1_GPIO_Port, LD1_Pin);
+			}
+		}
 	}
+
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

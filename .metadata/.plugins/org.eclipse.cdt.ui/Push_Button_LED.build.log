@@ -1,10 +1,10 @@
-17:11:53 **** Incremental Build of configuration Debug for project Push_Button_LED ****
+01:41:04 **** Incremental Build of configuration Debug for project Push_Button_LED ****
 make -j20 all 
 arm-none-eabi-size  Push_Button_LED.elf 
    text	   data	    bss	    dec	    hex	filename
-   7212	     16	   1568	   8796	   225c	Push_Button_LED.elf
+   7316	     16	   1568	   8900	   22c4	Push_Button_LED.elf
 Finished building: default.size.stdout
  
 
-17:11:53 Build Finished. 0 errors, 0 warnings. (took 197ms)
+01:41:05 Build Finished. 0 errors, 0 warnings. (took 206ms)
 
