@@ -1,0 +1,10 @@
+03:39:00 **** Incremental Build of configuration Debug for project Potentiometer_LED ****
+make -j20 all 
+arm-none-eabi-size  Potentiometer_LED.elf 
+   text	   data	    bss	    dec	    hex	filename
+  13452	     16	   1720	  15188	   3b54	Potentiometer_LED.elf
+Finished building: default.size.stdout
+ 
+
+03:39:00 Build Finished. 0 errors, 0 warnings. (took 198ms)
+
